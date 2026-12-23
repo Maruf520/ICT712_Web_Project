@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+
+{% block title %}Session Demo{% endblock %}
+
+{% block content %}
+    <!-- count comes from the session -->
+    <h1>Session Demo</h1>
+    <p>You have visited this page {{ count }} time{{ count|pluralize }}.</p>
+{% endblock %}
